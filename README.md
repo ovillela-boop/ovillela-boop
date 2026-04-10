@@ -19,7 +19,7 @@ Currently focused on:
 ---
 ## 📊 GitHub Stats
 
-![Oscar's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight)
+![Oscar's GitHub stats](https://github-readme-stats.vercel.app/api?username=ovillela-boop&show_icons=true&theme=tokyonight)
 
 ## 🧠 Projects
 
