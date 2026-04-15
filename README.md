@@ -1,18 +1,18 @@
 # Hi, I'm Oscar 👋
 
 💻 Computer Science student at California State University, Fullerton  
-🛠️ Builder focused on full-stack development, systems, and real-world problem solving  
+🛠️ Builder focused on full-stack development, systems, and I love solving real-world problems
 🚗 Hands-on engineer (code + cars + everything in between)
 
 ---
 
 ## 🚀 About Me
 I'm a developer who enjoys building practical systems—from real-time web apps to database-backed tools.  
-I like understanding how things work at a deeper level, whether it's backend architecture, system design, or debugging complex issues.
+I like understanding from a deeper level, I would spend time finding the issue instead of trying to band-aid fix it.
 
 Currently focused on:
 - Full-stack web development (React, Node, Python)
-- System design & backend architecture
+- System design & backend architecture (Frontend, Backend, and Database)
 - Database modeling (SQL / NoSQL)
 - Real-time applications (WebSockets)
 
@@ -20,22 +20,23 @@ Currently focused on:
 
 ## 🧠 Projects
 
-### 🔐 SecureChat
+### 🔐 SecureChat (School Group Project)
 Real-time messaging app with WebSockets  
 - Heartbeat system for connection stability  
 - Rate limiting for spam prevention  
 - Focus on secure communication principles  
 
-### 📊 AlgoShow
+### 📊 AlgoShow (Independent Work)
 Algorithm visualizer for learning data structures  
 - Interactive UI for algorithm behavior  
 - Focus on clarity and education  
 
-### 🗂️ ProjectPilot
+### 🗂️ Scheduling App
 Task / project management tool  
 - CRUD operations for tasks and lists  
 - Backend + database integration  
 
+### To Do App
 ---
 
 ## 🛠️ Tech Stack
